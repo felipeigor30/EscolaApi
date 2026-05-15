@@ -1,0 +1,8 @@
+bin/
+obj/
+.vs/
+*.user
+*.suo
+# *.db  Coloquei o banco na subida
+*.db-shm
+*.db-wal
